@@ -10,8 +10,6 @@
 
 * [[環境構築|setup]] 
 
-* [[接続確認|connection-test]] 
-
 * [[オンラインマニュアル|manual]]
 
 
