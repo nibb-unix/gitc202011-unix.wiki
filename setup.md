@@ -2,8 +2,6 @@
 
 今回のトレーニングコースはオンラインでの開催となります。受講生の皆さんは、以下ガイドにしたがって、事前にお手持ちのコンピュータで環境を構築しておいてください。
 
-### 環境構築が終わりましたら [connection test](https://github.com/nibb-gitc/gitc2020jun-rnaseq/wiki/connection-test) の手順に従い接続テストを行ってください。
-
 ## 受講用
 * オンラインレクチャー・サポートのためのソフトウェアをお手持ちの端末にインストールしてください。
   * Zoom　
@@ -36,7 +34,3 @@
     * OS標準の"ターミナル.app"を使用します。使用方法は[こちら](https://github.com/nibb-unix/gitc202011-unix/blob/master/documents/terminal.pdf)
   * Windows10 
     * Windows Subsystem for Linux および Windows Terminal を使用します。使用方法は[こちら](https://github.com/nibb-unix/gitc202011-unix/blob/master/documents/WSL.pdf)
-
-### 以上の構築が終わりましたら、[connection test](https://github.com/nibb-unix/gitc202011-unix/wiki/connection-test) の手順に従って接続テストを行ってください
-
-
