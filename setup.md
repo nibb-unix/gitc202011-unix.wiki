@@ -10,8 +10,8 @@
     * クライアント版を推奨いたします。
     * インストール・利用方法は[こちら](https://github.com/nibb-unix/gitc202011-unix/blob/master/documents/Zoom_setup.pdf)
 
-  * Discord　
-    * https://discord.com/download
+  * Slack
+    * https://slack.com/intl/ja-jp/downloads/
     * 講義中でのマシントラブル、個別の質問などの対応に使用します。
     * クライアント版を推奨いたします。
 
