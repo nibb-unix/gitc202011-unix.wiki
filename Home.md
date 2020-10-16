@@ -12,6 +12,12 @@
 
 * [[オンラインマニュアル|manual]]
 
+## UNIX 環境の構築に関する資料
+
+PDF
+
+* [Mac UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/terminal.pdf)
+* [Windows UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/WSL.pdf)
 
 ## 宿題
 
@@ -49,14 +55,6 @@
 ## サンプルデータ
 
 * [サンプルデータ]()
-
-## UNIX 環境の構築に関する資料
-
-PDF
-
-* [Mac UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/terminal.pdf)
-* [Windows UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/WSL.pdf)
-
 
 ## よくある質問
 * [[FAQ|faq]]
