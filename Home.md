@@ -14,8 +14,6 @@
 
 ## UNIX 環境の構築に関する資料
 
-PDF
-
 * [Mac UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/terminal.pdf)
 * [Windows UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/WSL.pdf)
 
