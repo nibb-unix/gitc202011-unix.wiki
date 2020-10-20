@@ -19,9 +19,10 @@
 
 ## ローカルPCにインストール
 * コースで使う解析ソフトウェアをお手持ちの端末にインストールしてください。
-  * R　
+  * R
     * https://www.r-project.org/
-    * 追加のパッケージとして edgeR, dendextend, gplots が必要です。関連するパッケージも含めてインストールしてください。
+  * FastQC　
+    * https://www.bioinformatics.babraham.ac.uk/projects/fastqc/
   * 表計算ソフトウェア（必須ではありません）
     * データの閲覧にのみ使用します。
     * Excel, Numbers, LibreOffice, OpenOffice Calc など何を使用しても構いません。
