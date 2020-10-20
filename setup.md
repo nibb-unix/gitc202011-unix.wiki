@@ -19,8 +19,6 @@
 
 ## ローカルPCにインストール
 * コースで使う解析ソフトウェアをお手持ちの端末にインストールしてください。
-  * IGV 
-    * http://software.broadinstitute.org/software/igv/
   * R　
     * https://www.r-project.org/
     * 追加のパッケージとして edgeR, dendextend, gplots が必要です。関連するパッケージも含めてインストールしてください。
