@@ -1,0 +1,10 @@
+## オンライン受講のための環境構築
+
+* [[環境構築|setup]] 
+
+* [[オンラインマニュアル|manual]]
+
+## UNIX 環境の構築に関する資料
+
+* [Mac UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/terminal.pdf)
+* [Windows UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/WSL.pdf)
