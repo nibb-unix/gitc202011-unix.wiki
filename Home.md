@@ -55,7 +55,7 @@
 * [サンプルデータ]()
 
 ## よくある質問
-* [[FAQ|faq]]
+* [[FAQ|FAQ]]
 
 ## Errata
 * [[Errata|Errata]]
