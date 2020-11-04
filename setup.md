@@ -2,6 +2,7 @@
 
 今回のトレーニングコースはオンラインでの開催となります。受講生の皆さんは、以下ガイドにしたがって、事前にお手持ちのコンピュータで環境を構築しておいてください。
 
+
 ## 受講用
 * オンラインレクチャー・サポートのためのソフトウェアをお手持ちの端末にインストールしてください。
   * Zoom　
@@ -35,3 +36,8 @@
     * OS標準の"ターミナル.app"を使用します。使用方法は[こちら](https://github.com/nibb-unix/gitc202011-unix/blob/master/documents/terminal.pdf)
   * Windows10 
     * Windows Subsystem for Linux および Windows Terminal を使用します。使用方法は[こちら](https://github.com/nibb-unix/gitc202011-unix/blob/master/documents/WSL.pdf)
+
+### デュアルディスプレイの推奨
+* 本講習は一般的なノートPCでも受講いただけますが、下記の環境であるとより一層受講しやすくなります。
+  * デュアルディスプレイ(講義画面(Zoom)と演習画面(演習環境及び質問対応ツールのSlack)を分離するため)
+  * 安定したネット通信ができる環境(例: 有線LAN接続)
