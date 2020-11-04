@@ -11,6 +11,4 @@
 * [[正誤表|Errata]]
 * [[受講後アンケート|]]
 
-## 参考資料
-
 #### [[Wikiトップ|https://github.com/nibb-unix/gitc202011-unix/wiki/]]
