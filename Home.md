@@ -43,6 +43,8 @@
 * [UNIXによるテキストファイル処理]()
 * [生物情報解析システムの紹介]()
 
+講義資料の著作権は基礎生物学研究所に帰属します。無断転載や営利使用を禁止します。引用等のお問い合わせは内山准教授まで (uchiyama@nibb.ac.jp)
+
 #### 講義資料補足
 * [[qsub 実行例|qsub]]
 * [macOSにおけるhomebrewの使い方](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/brew.pdf)
