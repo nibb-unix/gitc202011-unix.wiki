@@ -13,7 +13,7 @@
 |ファイルの末尾10行を表示|tail|TAIL|tail _file_|
 |ファイルコピー|cp|CoPy|cp _file1_ _file2_|
 |ファイル移動|mv|MoVe|mv f_file1_ _file2_|
-|ファイル削除rm|ReMove|rm _file_|
+|ファイル削除|rm|ReMove|rm _file_|
 |ファイルの権限を変更|chmod|Change MODe|chmod u+x _file_|
 |シンボリックリンクを作成|ln -s|LiNk|ln -s _file_ directory|
 |ファイルの行数・単語数をカウント|wc|Word Count|wc _file_|
@@ -28,9 +28,8 @@
 |コマンドのマニュアルを表示|man|MANual|man command|
 |引数の文字列/変数を表示|echo|ECHO|echo string|
 |テキストエディタ(vi)を起動|vi|VIsual editor|vi|
-|テキストエディタ(emacs)を起動|emacs|VIsual editor|emacs|
+|テキストエディタ(emacs)を起動|emacs|EMACS|emacs|
 |暗号化された通信経路で別のマシンにログイン|ssh|Secure SHell|ssh _username@hostname_|
-|暗号化された通信経路で別のマシンにファイルをコピー|scp|	Secure CoPy|scp _file1_ _username@hostname:file2_|
-|暗号化された通信経路で別のマシンにファイルを転送|sftp|Secure File Transfer Protocol|sftp _hostname_|
+|暗号化された通信経路で別のマシンにファイルコピー|scp|	Secure CoPy|scp _file1_ _username@hostname:file2_|
 |ウェブサーバからファイルを取得|curl|Client for URLs|curl _url_|
 |gitで管理されたリポジトリの取得|git|git|git clone _url_|
