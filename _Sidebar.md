@@ -12,5 +12,5 @@
 * [[受講後アンケート|]]
 
 ## 参考
-* [[コマンド早見表|commands]]
+* [[UNIXコマンド早見表|commands]]
 #### [[Wikiトップ|https://github.com/nibb-unix/gitc202011-unix/wiki/]]
