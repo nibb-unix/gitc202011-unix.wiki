@@ -8,3 +8,7 @@
 
 * [Mac UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/terminal.pdf)
 * [Windows UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/WSL.pdf)
+
+## アプリケーションを自身のPCにインストールする方法
+* Mac
+* Windows
