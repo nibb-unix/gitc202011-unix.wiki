@@ -15,11 +15,11 @@ brew tap brewsci/bio
 4. Homebrew を用いて各種ソフトウェアをインストール
 
 ```
-brew install -v bowtie2
-brew install -v fastqc
-brew install -v seqkit
-brew install -v cutadapt
-brew install -v sratoolkit
+brew install bowtie2
+brew install fastqc
+brew install seqkit
+brew install cutadapt
+brew install sratoolkit
 ```
 
 5. Homebrew を用いて python3系をインストール
