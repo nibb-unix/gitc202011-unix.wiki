@@ -42,7 +42,7 @@ pip3 install HTSeq
 
 #### 参考：
 * [Homebrew(パッケージ管理システム）](https://ja.wikipedia.org/wiki/Homebrew_(%E3%83%91%E3%83%83%E3%82%B1%E3%83%BC%E3%82%B8%E7%AE%A1%E7%90%86%E3%82%B7%E3%82%B9%E3%83%86%E3%83%A0))
-* [macOSにおけるhomebrewの使い方](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/brew.pdf)
+* [Homebrewの使い方(前講習会時の資料）](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/brew.pdf)
 * [pythonとは](https://ja.wikipedia.org/wiki/Python)
 * [pipとは](https://ja.wikipedia.org/wiki/Pip)
 
