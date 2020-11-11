@@ -8,24 +8,17 @@
 
 ## オンライン受講のための環境構築
 
-* [[環境構築|setup]] 
-
-* [[受講マニュアルおよび注意点|manual]]
-
-## UNIX 環境の構築に関する資料
-
-* [Mac UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/terminal.pdf)
-* [Windows UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/WSL.pdf)
+* [[環境構築|support]] 
 
 ## 宿題
 
 受講生の方は以下の宿題を終わらせてトレーニングコースにのぞんで下さい。
 
-[[宿題|homework]] 
+* [[宿題|homework]] 
 
 ## 日程
 
-[[Program|program]] 
+* [[Program|program]] 
 
 ## 講義資料 
 
