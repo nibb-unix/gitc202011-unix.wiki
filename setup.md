@@ -10,6 +10,7 @@
     * 講義はZoomで配信されます。
     * クライアント版を推奨いたします。
     * インストール・利用方法は[こちら](https://github.com/nibb-unix/gitc202011-unix/blob/master/documents/Zoom_setup.pdf)
+    * 可能な限りアップデートを行っていただき、バージョン5以上での利用をお願いします。
 
   * Slack
     * https://slack.com/intl/ja-jp/downloads/
