@@ -50,11 +50,11 @@ mkdir ~/bin
 3. バイナリで実行できるファイルの準備
 
 以下のソフトウェアをダウンロードします。
-```
+
 bowtie2	http://bowtie-bio.sourceforge.net/bowtie2/index.shtml
 seqkit	https://bioinf.shenwei.me/seqkit/download/
 sratoolkit  https://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=software
-```
+
 OSを選択する場合、「Ubuntu/Debian」または「Linux」を選んでください。これらのソフトウェアはWSL上で動作するので、Windows版を選択しても動作しません。<br>
 DLしたファイルは、展開したあと、実行形式のファイルを ~/bin に置きます。
 
