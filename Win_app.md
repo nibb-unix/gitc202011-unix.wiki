@@ -51,8 +51,8 @@ mkdir ~/bin
 
 以下のソフトウェアをダウンロードします。
 
-bowtie2	http://bowtie-bio.sourceforge.net/bowtie2/index.shtml
-seqkit	https://bioinf.shenwei.me/seqkit/download/
+bowtie2	http://bowtie-bio.sourceforge.net/bowtie2/index.shtml<br>
+seqkit	https://bioinf.shenwei.me/seqkit/download/<br>
 sratoolkit  https://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=software
 
 OSを選択する場合、「Ubuntu/Debian」または「Linux」を選んでください。これらのソフトウェアはWSL上で動作するので、Windows版を選択しても動作しません。<br>
