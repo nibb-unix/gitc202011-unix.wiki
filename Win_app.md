@@ -6,8 +6,6 @@ GITC準備編で使用する各ソフトウェアを、Windows10 で使用する
 
 以下、使用したディストリは Ubuntu 18.04 LTS です。
 
-----
-
 0. WSLとWindowsのディレクトリ位置
 
 WSLを起動するとカレントディレクトリが /mnt/c/Users/(Windowsのユーザー名） になります。
