@@ -112,9 +112,9 @@ sudo apt install libbz2-dev
 sudo apt install liblzma-dev
 sudo apt install libcurl4-nss-dev
 ```
-最後にmakeでエラーが出なければOKです。フォルダに samtool という実行形式のファイルができているはずなので、~/bin にコピーしましょう。
+最後にmakeでエラーが出なければOKです。フォルダに samtools という実行形式のファイルができているはずなので、~/bin にコピーしましょう。
 ```
-cp samtool ~/bin/
+cp samtools ~/bin/
 ```
 6. ソフトウェアの確認
 
