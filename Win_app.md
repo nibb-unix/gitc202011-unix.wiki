@@ -32,7 +32,7 @@ sudo apt dist-upgrade  #（更新されたファイルをDLしてアップデー
 2. パスを通す
 
 DLしたバイナリ形式のファイルや、pip（Pythonパッケージのユーティリティ）でインストールしたファイルは、bashから参照できないのでパスを通します。<br>
-~/.bash_profile 作成・編集し、以下を記載して保存します。
+~/.bash_profile を作成・編集し、以下を記載して保存します。
 ```
 PATH=$PATH:~/bin
 PATH=$PATH:~/.local/bin
