@@ -95,9 +95,9 @@ tar xfv samtools-1.11.tar.bz2
 ```
 cd samtools-1.11
 ```
-.configureを実行します。
+./configureを実行します。
 ```
-/.configure
+./configure
 ```
 prefixは必要な場合に付けてください。その後、makeします。
 ```
