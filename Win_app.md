@@ -6,7 +6,7 @@ WSL/WSL2 のいずれでも構いません。
 
 参考）https://docs.microsoft.com/ja-jp/windows/wsl/install-win10
 
-以下、使用したディストリは Ubuntu 18.04 LTS です。
+以下、使用したディストリビューションは Ubuntu 18.04 LTS です。
 
 ***
 
