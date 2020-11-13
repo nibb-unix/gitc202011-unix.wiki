@@ -58,7 +58,7 @@ sratoolkit  https://trace.ncbi.nlm.nih.gov/Traces/sra/sra.cgi?view=software
 OSを選択する場合、「Ubuntu/Debian」または「Linux」を選んでください。これらのソフトウェアはWSL上で動作するので、Windows版を選択しても動作しません。<br>
 DLしたファイルは、展開したあと、実行形式のファイルを ~/bin に置きます。
 
-４. pipでインストールできるファイルの準備
+4. pipでインストールできるファイルの準備
 
 Pythonで動かすソフトウェアを準備します。まずはpip3をインストールします。
 ```
@@ -129,7 +129,7 @@ which (command-name)
 
 以下の２つのソフトウェアはWindowsのGUIで動作します。
 
-　R　https://cran.r-project.org
-　FastQC　https://www.bioinformatics.babraham.ac.uk/projects/fastqc/
+R　https://cran.r-project.org<br>
+FastQC　https://www.bioinformatics.babraham.ac.uk/projects/fastqc/
 
 それぞれのWindows版をDLし、インストールを行ってください。FastQCは追加でJavaランタイムが必要な場合があります。
