@@ -33,8 +33,8 @@
 * [NGS基本データフォーマット](https://github.com/nibb-unix/gitc202011-unix/blob/master/textbook/4_format.pdf)
 * [クオリティコントロールとNGS基本ツール](https://github.com/nibb-unix/gitc202011-unix/blob/master/textbook/5_NGS.pdf)
 * [エディタとスクリプト](https://github.com/nibb-unix/gitc202011-unix/blob/master/textbook/6_editor.pdf)
-* [UNIXによるテキストファイル処理]()
-* [生物情報解析システムの紹介]()
+* [UNIXによるテキストファイル処理](https://github.com/nibb-unix/gitc202011-unix/blob/master/textbook/7_text.pdf)
+* [生物情報解析システムの紹介](https://github.com/nibb-unix/gitc202011-unix/blob/master/textbook/8_bias.pdf)
 
 講義資料の著作権は基礎生物学研究所に帰属します。無断転載や営利使用を禁止します。引用等のお問い合わせは内山准教授まで (uchiyama＠nibb.ac.jp：＠は半角に)
 
