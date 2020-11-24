@@ -24,15 +24,15 @@
 
 カラー版PDF
 #### 11/26分
-* [ゲノムインフォマティクス・トレーニングコース概要]()
-* [UNIX基本コマンド]()
-* [R入門]()
-* [統計学入門]()
+* [ゲノムインフォマティクス・トレーニングコース概要](https://github.com/nibb-unix/gitc202011-unix/blob/master/textbook/0_intro.pdf)
+* [UNIX基本コマンド](https://github.com/nibb-unix/gitc202011-unix/blob/master/textbook/1_UNIX.pdf)
+* [R入門](https://github.com/nibb-unix/gitc202011-unix/blob/master/textbook/2_R.pdf)
+* [統計学入門](https://github.com/nibb-unix/gitc202011-unix/blob/master/textbook/3_statistics.pdf)
 
 #### 11/27分
-* [NGS基本データフォーマット]()
-* [クオリティコントロールとNGS基本ツール]()
-* [エディタとスクリプト]()
+* [NGS基本データフォーマット](https://github.com/nibb-unix/gitc202011-unix/blob/master/textbook/4_format.pdf)
+* [クオリティコントロールとNGS基本ツール](https://github.com/nibb-unix/gitc202011-unix/blob/master/textbook/5_NGS.pdf)
+* [エディタとスクリプト](https://github.com/nibb-unix/gitc202011-unix/blob/master/textbook/6_editor.pdf)
 * [UNIXによるテキストファイル処理]()
 * [生物情報解析システムの紹介]()
 
