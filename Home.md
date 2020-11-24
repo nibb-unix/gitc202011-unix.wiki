@@ -22,7 +22,7 @@
 
 ## 講義資料 
 
-カラー版PDF
+カラー版PDF(正常に表示されない場合はダウンロードしてご覧ください)
 #### 11/26分
 * [ゲノムインフォマティクス・トレーニングコース概要](https://github.com/nibb-unix/gitc202011-unix/blob/master/textbook/0_intro.pdf)
 * [UNIX基本コマンド](https://github.com/nibb-unix/gitc202011-unix/blob/master/textbook/1_UNIX.pdf)
