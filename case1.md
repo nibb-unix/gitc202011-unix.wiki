@@ -2,7 +2,7 @@
 
 RNA-Seq 解析のデータを使って、Unix やR の基本コマンドを使ってもう一歩先の解析を行ってみよう。
 
-```~/data/8_ex/rnaseq``` に移動しよう。この下の ```results``` ディレクトリには、12サンプルのRNA-Seq データをそれぞれ大腸菌ゲノムにマッピングした結果から、```htseq-count``` コマンド(```https://htseq.readthedocs.io/en/release_0.11.1/count.html```)を使って、遺伝子
+```~/data/9_ex/rnaseq``` に移動しよう。この下の ```results``` ディレクトリには、12サンプルのRNA-Seq データをそれぞれ大腸菌ゲノムにマッピングした結果から、```htseq-count``` コマンド(```https://htseq.readthedocs.io/en/release_0.11.1/count.html```)を使って、遺伝子
 ごとにその領域に重なるリード数を単純にカウントした結果(```ecoli.*.htseq```)が格納されて
 いる。UNIX コマンドを使って、この結果を整理してみよう。
 
