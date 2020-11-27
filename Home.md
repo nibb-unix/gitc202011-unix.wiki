@@ -56,7 +56,9 @@
 * [[Errata|Errata]]
 
 ## アンケート
-* [受講後、アンケートにご協力ください]()
+受講後、アンケートにご協力ください
+* [受講生](https://forms.gle/D6QCcGMtUeZgWLzUA)
+* [聴講生](https://forms.gle/PbvDi3puTSt48Wiq6)
 
 ## Web links
 R
