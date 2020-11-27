@@ -7,7 +7,7 @@
 ## UNIX 環境の構築に関する資料
 
 * [Mac UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/terminal.pdf)
-* [Windows UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/WSL.pdf)
+* [Windows UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202011-unix/blob/master/documents/WSL.pdf)
 
 ## 解析用ソフトウェアを自身のPCにインストールする方法
 #### （受講時に必須ではありません）
