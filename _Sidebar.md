@@ -13,4 +13,5 @@
 
 ## 参考
 * [[UNIXコマンド早見表|commands]]
+* [[前回のRNA-Seq入門 実践編 Wiki|https://github.com/nibb-gitc/gitc2020jun-rnaseq/wiki]]
 #### [[Wikiトップ|https://github.com/nibb-unix/gitc202011-unix/wiki/]]
