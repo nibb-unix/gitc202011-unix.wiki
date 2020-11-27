@@ -9,16 +9,16 @@
 
 
 
-## 実戦演習
+## 実践演習
 * [case1](https://github.com/nibb-unix/gitc202011-unix/wiki/case1) -- 実践演習１　RNA-Seq 解析結果の集計(1)
 * [case2](https://github.com/nibb-unix/gitc202011-unix/wiki/case2) -- 実践演習２　RNA-Seq 解析結果の集計(2)
 
 
 ***
 
-### 回答
-* [answer ex1](https://github.com/nibb-unix/gitc202011-unix/wiki/answer-ex1) -- ex1 回答
-* [answer ex2](https://github.com/nibb-unix/gitc202011-unix/wiki/answer-ex2) -- ex2 回答
-* [answer ex3](https://github.com/nibb-unix/gitc202011-unix/wiki/answer-ex3) -- ex3 回答
-* [answer ex4, ex5](https://github.com/nibb-unix/gitc202011-unix/wiki/answer-ex4,-ex5) -- ex4 & ex5 回答
-* [answer ex6, ex7](https://github.com/nibb-unix/gitc202011-unix/wiki/answer-ex6,-ex7) -- ex6 & ex7 回答
+### 解答
+* [answer ex1](https://github.com/nibb-unix/gitc202011-unix/wiki/answer-ex1) -- ex1 解答
+* [answer ex2](https://github.com/nibb-unix/gitc202011-unix/wiki/answer-ex2) -- ex2 解答
+* [answer ex3](https://github.com/nibb-unix/gitc202011-unix/wiki/answer-ex3) -- ex3 解答
+* [answer ex4, ex5](https://github.com/nibb-unix/gitc202011-unix/wiki/answer-ex4,-ex5) -- ex4 & ex5 解答
+* [answer ex6, ex7](https://github.com/nibb-unix/gitc202011-unix/wiki/answer-ex6,-ex7) -- ex6 & ex7 解答
