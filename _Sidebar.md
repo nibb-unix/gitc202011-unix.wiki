@@ -11,7 +11,7 @@
 * [[正誤表|Errata]]
 * 受講後アンケート
   * [[受講生の方|https://forms.gle/D6QCcGMtUeZgWLzUA]]
-  * [[聴講生の方|https://forms.gle/D6QCcGMtUeZgWLzUA]]
+  * [[聴講生の方|https://forms.gle/PbvDi3puTSt48Wiq6]]
 
 ## 参考
 * [[UNIXコマンド早見表|commands]]
