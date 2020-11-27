@@ -42,8 +42,8 @@ mkdir Mouse
 
 5. <u>＊</u>
     1. ```cd ..``` または ```cd ~/data/1_unix/exercise/test```
-    1. ```zcvf human.tar.gz Human```
-    1. ```ztvf human.tar.gz```
+    1. ```tar zcvf human.tar.gz Human```
+    1. ```tar ztvf human.tar.gz```
     1. ```rm -rf Human```
 
 
