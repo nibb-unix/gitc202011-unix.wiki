@@ -23,3 +23,4 @@
 * [answer ex4, ex5](https://github.com/nibb-unix/gitc202011-unix/wiki/answer-ex4,-ex5) -- ex4 & ex5 解答
 * [answer ex6, ex7](https://github.com/nibb-unix/gitc202011-unix/wiki/answer-ex6,-ex7) -- ex6 & ex7 解答
 * [answer ex_P1](https://github.com/nibb-unix/gitc202011-unix/wiki/answer-ex_P1) -- 実践演習 case1 解答
+* [answer ex_P1](https://github.com/nibb-unix/gitc202011-unix/wiki/answer-ex_P2) -- 実践演習 case2 解答
