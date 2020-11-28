@@ -153,3 +153,4 @@ cat("Null correlation values at p-value in two-sided:",
     RhoThresholdAllGenes, sep="\n")
 ```
 
+ここで得られる両側検定の値は毎回異なるが目安として`-0.8587046, 0.8947758`程度の値が得られる。
