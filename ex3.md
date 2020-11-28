@@ -66,9 +66,10 @@ nullPvalues <- sapply(1:1000, function(x) generate.null.t.test(200,3))
 ### 3. 以下はシロイヌナズナのトランスクリプトームデータからコサイン係数（類似度）を求め、あるコサイン係数が統計的にも有意かを調べる例です。
 (コサイン係数については実践編の「多変量解析」の資料を参照）
 相関係数が0ではないことを検定する方法は別にありますが、この例では「このデータが取りうるランダムな相関係数とは有意に異なるか」の２つの帰無仮説について調べます。
-* 3-1: データ中のある遺伝子の発現プロファイルと他のある遺伝子の発現プロファイルのコサイン係数が、データ内の数値から偶然得られる値とは有意に異なるかを_p=0.05_を基準に評価する。
+#### 3-1: データ中のある遺伝子の発現プロファイルと他のある遺伝子の発現プロファイルのコサイン係数が、データ内の数値から偶然得られる値とは有意に異なるかを_p=0.05_を基準に評価する。
 
 ```
+library(coop)
 
 ## function
 
@@ -126,5 +127,29 @@ hist(nullCosineMatrixForGene,
   xlab=expression(paste("Null distribution (", italic(R), ")"))
 )
 abline(v=Rthreshold, col="magenta")
+```
+
+#### 3-2.データ中のある遺伝子の発現プロファイルと他のある遺伝子の発現プロファイルのコサイン係数が、データ内の全ての遺伝子ペアから偶然得られる値とは有意に異なるかを_p=0.05_を基準に評価するための閾値となるコサイン係数を求める。
+
+```R
+## function
+# random sampling of correlations to collect correlation of random gene pairs:
+# get distribution of correlation for random gene pairs to check a correlation 
+# of interest is particularly high or low in the data
+compute.null.cosine.genes <- function(alpha){
+  rhoMatrix <- tcosine(dat)
+  rhoDist   <- as.dist(rhoMatrix)
+
+  nullCosines <- sample(rhoDist, nrow(dat), replace=TRUE)
+  quantile(nullCosines, c(alpha/2, 1-alpha/2))
+}
+
+## main
+## 上記3-1から継続
+nullCosineMatrixForGenes <- sapply(1:1000, function(x) compute.null.cosine.genes(0.05))
+RhoThresholdAllGenes     <- rowMeans(nullCosineMatrixForGenes)
+
+cat("Null correlation values at p-value in two-sided:", 
+    RhoThresholdAllGenes, sep="\n")
 ```
 
