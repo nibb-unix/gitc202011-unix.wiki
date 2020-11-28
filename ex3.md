@@ -63,5 +63,68 @@ nullPvalues <- sapply(1:1000, function(x) generate.null.t.test(200,3))
 * 問2-2. nullPvaluesのうち、0.05以下の検定はいくつあったか？　length, which等を使って確認しなさい。
 * 問2-3. このシミュレーションを再度行った際には同様な結果が得られるか？確認しなさい。
 
-### 3. 以下はシロイヌナズナのトランスクリプトームデータからコサイン係数（類似度）を求め、あるコサイン係数が統計的にも有意かを調べる例です。相関係数が0ではないことを検定する方法は別にありますが、この例では「このデータが取りうるランダムな相関係数とは有意に異なるか」の２つの帰無仮説について調べます。
+### 3. 以下はシロイヌナズナのトランスクリプトームデータからコサイン係数（類似度）を求め、あるコサイン係数が統計的にも有意かを調べる例です。
+(コサイン係数については実践編の「多変量解析」の資料を参照）
+相関係数が0ではないことを検定する方法は別にありますが、この例では「このデータが取りうるランダムな相関係数とは有意に異なるか」の２つの帰無仮説について調べます。
+* 3-1: データ中のある遺伝子の発現プロファイルと他のある遺伝子の発現プロファイルのコサイン係数が、データ内の数値から偶然得られる値とは有意に異なるかを_p=0.05_を基準に評価する。
+
+```
+
+## function
+
+# random sampling of values across samples:
+# check whether or not observed correlation value can be observed in a random data
+compute.null.cosine.gene <- function(row){
+  x <- dat
+  #rownames(x) <- colnames(x) <- NULL
+ 
+  permutated <- x
+  colnames(x) <- sample(colnames(x))
+
+  permutated <- rbind(
+    x[row,], permutated
+  )
+  tcosine(permutated)[row,-row]
+}
+
+# random sampling of correlations to collect correlation of random gene pairs:
+# get distribution of correlation for random gene pairs to check a correlation 
+# of interest is particularly high or low in the data
+compute.null.cosine.genes <- function(alpha){
+  rhoMatrix <- tcosine(dat)
+  rhoDist   <- as.dist(rhoMatrix)
+
+  nullCosines <- sample(rhoDist, nrow(dat), replace=TRUE)
+  quantile(nullCosines, c(alpha/2, 1-alpha/2))
+}
+
+
+## main
+dat <- read.delim("~/data/3_statistics/Sato_A_thaliana-P_syringae_arvRpt2_6h_expRatio_full.txt", header=TRUE, row.names=1)
+
+nullCosineMatrixForGene  <- sapply(1:1000, function(x) compute.null.cosine.gene(1))
+
+obs <- tcosine(dat)[1,-1]
+
+RhoThreshold  <- round(quantile(nullCosineMatrixForGene, 0.975), 3)
+
+par(mfrow=c(2,1))
+par(mar=c(4,4,1,1))
+histData   <- hist(
+  obs, main="", 
+  xlab=expression(paste("Observed correlations (", italic(R), ")"))
+)
+abline(v=Rthreshold, col="magenta")
+labelX <- Rthreshold
+labelString <- as.character(Rthreshold)
+text(x=Rthreshold+0.05, y=max(histData$count), 
+     label=expression(paste(italic("R")[p=0.05])),
+     adj=c(1,1))
+par(mar=c(5,4,1,1))
+hist(nullCosineMatrixForGene,
+  main="", 
+  xlab=expression(paste("Null distribution (", italic(R), ")"))
+)
+abline(v=Rthreshold, col="magenta")
+```
 
