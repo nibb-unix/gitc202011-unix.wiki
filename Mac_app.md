@@ -1,6 +1,6 @@
 ### Macに解析用ソフトウェアをインストール
 
-1. [Mac UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202002-unix/blob/master/documents/terminal.pdf) に従って、Command Line Tools と Homebrew をインストール
+1. [Mac UNIX環境構築ガイド](https://github.com/nibb-unix/gitc202011-unix/blob/master/documents/terminal.pdf) に従って、Command Line Tools と Homebrew をインストール
 
 2. Homebrew の formula を最新のものに更新
 ```
